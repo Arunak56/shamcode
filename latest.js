@@ -236,7 +236,7 @@ let useDTSpins = true;
 function dtspins() {
     useDTSpins = !useDTSpins;
 }
-var socket = io('http://54.38.159.96');
+var socket = io();
  // Listen for messages 
 socket.on('pragmaticTablesUpdate', function(data) { //console.log(data);
     var tid = pragmaticIDs.indexOf(Number(data[1]));
@@ -1772,4 +1772,5 @@ function findDistance(number, target) {
         }
     }
     return [Distance, direction];
+
 }
